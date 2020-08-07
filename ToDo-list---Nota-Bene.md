@@ -1,0 +1,40 @@
+# TODO:
+
+## Framework
+* Install la structure de Symfony
+* Gérer les sécurités
+
+## Users
+* Enregistrer un invité
+* Connecter un invité
+* Modifier/Supprimer un membre
+* Déconnecter un membre
+* Réinitialiser un mot de passe
+
+## Tricks
+* Ajouter une figure
+* Modifier/Supprimer une figure
+* Ajouter un commentaire
+* Modifier/Supprimer un commentaire
+
+## Theme
+* Installer un theme
+* Créer une page d'accueil
+* Créer une page de toutes les figures
+* Créer une page d'une figure avec commentaire
+* Créer une page de login
+* Créer une page d'enregistrement
+* Créer une page de réinitialisation de mot de passe
+
+# NOTA BENE:
+Idée de formats des liens:
+* **Homepage**:                            /
+* **Annuaire des tricks**:                 /tricks/
+* **1 figure particulière**:               /tricks/{trick-name}/
+* **Mise à jour d'une figure**:            /tricks/update/{trick-name}/
+* **Inscription au site**:                 /registration/
+* **Connexion au site**:                   /login/
+* **Déconnexion du site**:                 /logout/
+* **Oubli du mot de passe**:               /forgot-password/
+* **Réinitialisation du mot de passe**:    /reset-password/{token}/
+* **Validation de la création du compte**: /registration/activate/{token}/
