@@ -35,6 +35,6 @@ Idée de formats des liens:
 * **Inscription au site**:                 /registration/
 * **Connexion au site**:                   /login/
 * **Déconnexion du site**:                 /logout/
-* **Oubli du mot de passe**:               /forgot-password/
-* **Réinitialisation du mot de passe**:    /reset-password/{token}/
+* **Oubli du mot de passe**:               /password/recovery/
+* **Réinitialisation du mot de passe**:    /password/reset/{token}/
 * **Validation de la création du compte**: /registration/activate/{token}/
