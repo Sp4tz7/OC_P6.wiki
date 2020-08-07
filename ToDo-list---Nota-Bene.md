@@ -1,7 +1,7 @@
 # TODO:
 
 ## Framework
-* Install la structure de Symfony
+* Installer la structure de Symfony
 * Gérer les sécurités
 
 ## Users
