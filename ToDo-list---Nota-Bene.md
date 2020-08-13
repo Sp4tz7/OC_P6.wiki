@@ -2,6 +2,8 @@
 
 ## Framework
 * Installer la structure de Symfony
+* Installer les librairies tierces autorisées (twig, doctrine, ...)
+* Créer des fixtures
 * Gérer les sécurités
 
 ## Users
