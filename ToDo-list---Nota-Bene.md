@@ -3,7 +3,6 @@
 ## Framework
 * Installer la structure de Symfony
 * Installer les librairies tierces autorisées (twig, doctrine, ...)
-* Créer des fixtures
 * Gérer les sécurités
 
 ## Users
@@ -16,6 +15,8 @@
 ## Tricks
 * Ajouter une figure
 * Modifier/Supprimer une figure
+
+## Commentaires
 * Ajouter un commentaire
 * Modifier/Supprimer un commentaire
 
