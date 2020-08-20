@@ -34,7 +34,7 @@ Idée de formats des liens:
 * **Homepage**:                            /
 * **Annuaire des tricks**:                 /tricks/
 * **1 figure particulière**:               /tricks/{trick-name}/
-* **Mise à jour d'une figure**:            /tricks/update/{trick-name}/
+* **Mise à jour d'une figure**:            /tricks/{trick-name}/update/
 * **Inscription au site**:                 /registration/
 * **Connexion au site**:                   /login/
 * **Page du profil**:                      /profile/
