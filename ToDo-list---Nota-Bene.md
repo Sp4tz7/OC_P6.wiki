@@ -37,7 +37,7 @@ Idée de formats des liens:
 * **Mise à jour d'une figure**:            /tricks/update/{trick-name}/
 * **Inscription au site**:                 /registration/
 * **Connexion au site**:                   /login/
-* **Page du profil**:                      /login/
+* **Page du profil**:                      /profile/
 * **Déconnexion du site**:                 /logout/
 * **Oubli du mot de passe**:               /password/recovery/
 * **Réinitialisation du mot de passe**:    /password/reset/{token}/
