@@ -41,4 +41,4 @@ Idée de formats des liens:
 * **Déconnexion du site**:                 /logout/
 * **Oubli du mot de passe**:               /password/recovery/
 * **Réinitialisation du mot de passe**:    /password/reset/{token}/
-* **Validation de la création du compte**: /registration/activate/{token}/
+* **Validation de la création du compte**: /account/activate/{token}/
