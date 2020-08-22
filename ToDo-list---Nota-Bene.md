@@ -38,6 +38,7 @@ Idée de formats des liens:
 * **Inscription au site**:                 /registration/
 * **Connexion au site**:                   /login/
 * **Page du profil**:                      /profile/
+* **Modification du mot de passe**:        /profile/password/
 * **Déconnexion du site**:                 /logout/
 * **Oubli du mot de passe**:               /password/recovery/
 * **Réinitialisation du mot de passe**:    /password/reset/{token}/
